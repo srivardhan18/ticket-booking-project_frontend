@@ -1,0 +1,864 @@
+/* ----------------------------------------------------------
+   GLOBAL LIGHT THEME VARIABLES
+----------------------------------------------------------- */
+
+:root {
+  --bg: #f3f4f6;
+  --bg-elevated: #ffffff;
+  --bg-card: #ffffff;
+  --text: #111827;
+  --text-muted: #6b7280;
+  --accent: #6366f1;
+  --accent-soft: rgba(99, 102, 241, 0.15);
+  --radius-lg: 22px;
+  --radius-md: 16px;
+  --shadow-soft: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* Reset & Defaults */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f3f4f6;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--text);
+}
+
+/* App layout */
+
+.app-root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+}
+
+/* ----------------------------------------------------------
+   NAVBAR — LIGHT THEME
+----------------------------------------------------------- */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.9rem 2.2rem;
+  background: #ffffff;
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 700;
+  text-decoration: none;
+  color: #111827;
+  font-size: 1.15rem;
+}
+
+.nav-links a {
+  margin-left: 1.2rem;
+  font-size: 0.95rem;
+  text-decoration: none;
+  color: var(--text-muted);
+  transition: 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.nav-right .nav-btn {
+  text-decoration: none;
+  margin-left: 8px;
+}
+
+
+/* ----------------------------------------------------------
+   PAGE CONTAINER
+----------------------------------------------------------- */
+
+.page-container {
+  max-width: 1120px;
+  margin: 1.8rem auto 2.8rem;
+  padding: 0 1.25rem;
+}
+
+
+/* ----------------------------------------------------------
+   HERO SECTION — SLIDER
+----------------------------------------------------------- */
+
+.hero-section {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: #ffffff;
+  box-shadow: var(--shadow-soft);
+}
+
+.hero-slide {
+  height: 260px;
+  display: flex !important;
+  align-items: center;
+  padding-left: 3rem;
+  color: #ffffff;
+}
+
+.hero-1 {
+  background: url("/assets/banners/banner1.jpg") center/cover no-repeat;
+}
+.hero-2 {
+  background: url("/assets/banners/banner2.jpg") center/cover no-repeat;
+}
+.hero-3 {
+  background: url("/assets/banners/banner3.jpg") center/cover no-repeat;
+}
+
+.hero-content h1 {
+  font-size: 2rem;
+  margin-bottom: 0.4rem;
+}
+
+.hero-content p {
+  font-size: 0.98rem;
+  max-width: 420px;
+}
+
+
+/* ----------------------------------------------------------
+   SEARCH BAR
+----------------------------------------------------------- */
+
+.search-wrapper {
+  margin-top: 1.2rem;
+}
+
+.search-input {
+  width: 100%;
+  padding: 0.7rem 1rem;
+  border-radius: 999px;
+  border: 1px solid #d1d5db;
+  background: #ffffff;
+  color: #111827;
+  transition: 0.2s ease;
+}
+
+.search-input:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.25);
+}
+
+
+/* ----------------------------------------------------------
+   SECTION TITLES
+----------------------------------------------------------- */
+
+.section {
+  margin-top: 2.2rem;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 0.8rem;
+  background: linear-gradient(120deg, #f97316, #ec4899, #6366f1);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+
+/* ----------------------------------------------------------
+   CATEGORY CARDS — LIGHT MODE
+----------------------------------------------------------- */
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.2rem;
+}
+
+.category-card {
+  border-radius: var(--radius-md);
+  padding: 1.6rem 1.4rem;
+  background: #ffffff;
+  color: #1f2937;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 150px;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.category-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.15);
+}
+
+.category-title {
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.category-count {
+  margin-top: 0.5rem;
+  font-size: 0.95rem;
+  color: #4b5563;
+}
+
+.category-cta {
+  margin-top: 1.1rem;
+  font-size: 0.9rem;
+  background: rgba(99, 102, 241, 0.15);
+  display: inline-block;
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  color: #3730a3;
+}
+
+
+/* ----------------------------------------------------------
+   EVENT CARDS — LIGHT MODE
+----------------------------------------------------------- */
+
+.card-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.3rem;
+  margin-top: 1.1rem;
+}
+
+.event-card {
+  border-radius: var(--radius-md);
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  overflow: hidden;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  transition: 0.25s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.15);
+}
+
+.event-card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+}
+
+.event-body {
+  padding: 0.85rem 0.95rem 1rem;
+}
+
+.event-body h4 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.event-meta {
+  margin: 0.3rem 0;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  display: flex;
+  gap: 0.25rem;
+  flex-wrap: wrap;
+}
+
+.event-seats {
+  margin-top: 0.1rem;
+  font-size: 0.85rem;
+  color: #4f46e5;
+}
+
+
+/* ----------------------------------------------------------
+   EVENT DETAILS PAGE
+----------------------------------------------------------- */
+
+.event-detail {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 1.8rem;
+  margin-top: 1.4rem;
+}
+
+.event-detail-banner img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+}
+
+.event-detail-info h1 {
+  margin-top: 0;
+}
+
+.event-detail-category {
+  color: #4f46e5;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.event-detail-description {
+  margin-bottom: 0.7rem;
+  color: var(--text-muted);
+}
+
+.primary-btn,
+.secondary-btn {
+  border-radius: 999px;
+  padding: 0.6rem 1.4rem;
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+/* Primary Button */
+.primary-btn {
+  background: #ff2461;
+  color: white;
+  transition: 0.25s ease;
+}
+
+.primary-btn:hover {
+  background: #ff0050;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(255, 0, 80, 0.35);
+}
+
+/* Secondary Button */
+.secondary-btn {
+  background: transparent;
+  border: 2px solid #6366f1;
+  color: #3730a3;
+}
+
+.secondary-btn:hover {
+  background: #6366f1;
+  color: white;
+  transform: translateY(-2px);
+}
+
+
+/* ----------------------------------------------------------
+   PROFILE CARD
+----------------------------------------------------------- */
+
+.profile-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-soft);
+}
+
+
+/* ---------------------------
+   Modern Footer
+---------------------------- */
+
+.footer {
+  background: #ffffff;
+  padding: 45px 30px 20px;
+  border-top: 1px solid #e5e7eb;
+  margin-top: 40px;
+}
+
+.footer-container {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 35px;
+}
+
+.footer-col h2.footer-logo {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  background: linear-gradient(90deg, #ff4d79, #6366f1);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.footer-col h4 {
+  margin-bottom: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+.footer-col ul {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.footer-col ul li {
+  margin: 8px 0;
+}
+
+.footer-col ul li a {
+  color: #6b7280;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: 0.25s ease;
+}
+
+.footer-col ul li a:hover {
+  color: #111827;
+  transform: translateX(4px);
+}
+
+.footer-col p {
+  color: #6b7280;
+  max-width: 200px;
+}
+
+/* Social Icons */
+.social-row {
+  display: flex;
+  gap: 16px;
+  margin-top: 8px;
+}
+
+.social-row span {
+  font-size: 1.3rem;
+  cursor: pointer;
+  color: #6b7280;
+  transition: 0.25s ease;
+}
+
+.social-row span:hover {
+  color: #6366f1;
+  transform: translateY(-3px);
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 25px;
+  padding-top: 15px;
+  font-size: 0.85rem;
+  color: #6b7280;
+  border-top: 1px solid #e5e7eb;
+}
+
+
+
+/* ----------------------------------------------------------
+   AUTH FORMS (LOGIN / REGISTER)
+----------------------------------------------------------- */
+
+.auth-card {
+  max-width: 420px;
+  margin: 2rem auto;
+  padding: 1.8rem 1.6rem;
+  border-radius: 18px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  box-shadow: var(--shadow-soft);
+}
+
+.auth-card h2 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.auth-form label {
+  font-size: 0.9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.auth-form input {
+  padding: 0.55rem 0.75rem;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  background: #ffffff;
+  color: #111827;
+}
+
+.auth-error {
+  background: rgba(255, 0, 0, 0.1);
+  border: 1px solid rgba(255, 0, 0, 0.5);
+  color: #991b1b;
+  padding: 0.4rem 0.6rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  margin-bottom: 0.6rem;
+}
+
+.auth-footer-text {
+  margin-top: 0.9rem;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+/* ===========================================
+   HERO SLIDER FIXED CSS — CLEAN + VISIBLE IMAGE
+   =========================================== */
+
+
+.hero-section {
+  width: 100%;
+  margin-bottom: 40px;
+}
+
+.hero-slide {
+  position: relative;
+  height: 360px;
+  border-radius: 28px;
+
+  /* BACKGROUND IMAGE WILL BE VISIBLE NOW */
+  background-size: cover;
+  background-position: center;
+
+  /* FLEX FOR CONTENT */
+  display: flex !important;
+  align-items: center;
+  padding: 60px;
+
+  color: white;
+  overflow: hidden; /* Ensures rounded corners work */
+}
+
+/* GRADIENT OVERLAY */
+.hero-slide::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  /* BEAUTIFUL DARK-TO-LIGHT OVERLAY */
+  background: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0.7),
+    rgba(0, 0, 0, 0.3),
+    rgba(0, 0, 0, 0)
+  );
+
+  z-index: 1;
+  border-radius: 28px;
+}
+
+/* CONTENT ALWAYS ABOVE OVERLAY */
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 550px;
+}
+
+/* TEXT */
+.hero-content h1 {
+  font-size: 48px;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+.hero-content p {
+  font-size: 20px;
+  margin-top: 12px;
+  margin-bottom: 20px;
+  opacity: 0.9;
+}
+
+/* BUTTON (Responsive & Modern) */
+.primary-btn {
+  background: #ff0066;
+  color: white;
+  padding: 14px 32px;
+  border-radius: 14px;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 600;
+  transition: 0.25s ease;
+}
+
+.primary-btn:hover {
+  background: #d40056;
+  transform: translateY(-2px);
+}
+
+/* MOBILE FIX */
+@media (max-width: 768px) {
+  .hero-slide {
+    height: 260px;
+    padding: 30px;
+  }
+
+  .hero-content h1 {
+    font-size: 28px;
+  }
+
+  .hero-content p {
+    font-size: 16px;
+  }
+
+  .primary-btn {
+    padding: 10px 22px;
+    font-size: 16px;
+  }
+}
+
+
+
+/* ----------------------------------------------------------
+   FIX 3 — EVENT DETAILS BUTTONS SPACING
+----------------------------------------------------------- */
+.event-detail-buttons {
+  margin-top: 1rem;
+  display: flex;
+  gap: 1rem;
+}
+
+
+/* ----------------------------------------------------------
+   FIX 4 — FOOTER SOCIAL ICON STYLING
+----------------------------------------------------------- */
+.social-row span {
+  margin-right: 0.4rem;
+  font-size: 1.25rem;
+  color: #4b5563;
+  transition: 0.25s ease;
+}
+
+.social-row span:hover {
+  color: #6366f1;
+}
+
+/* ----------------------------------------------------------
+   FIX 5 — BUTTON FOCUS EFFECTS
+----------------------------------------------------------- */
+button:focus,
+.primary-btn:focus,
+.secondary-btn:focus,
+.search-input:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.25);
+}
+
+/* ----------------------------------------------------------
+   For Profile
+----------------------------------------------------------- */
+
+.profile-booking-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+}
+
+.profile-booking-item {
+  background: #f9f9ff;
+  padding: 16px;
+  margin-bottom: 12px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.profile-booking-item .small {
+  padding: 6px 14px;
+  font-size: 14px;
+}
+
+/* ----------------------------------------------------------
+   For Booking
+----------------------------------------------------------- */
+
+.booking-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.booking-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 12px;
+  display: flex;
+  gap: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.booking-card.past {
+  opacity: 0.7;
+}
+
+.booking-img {
+  width: 140px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.booking-info {
+  flex: 1;
+}
+
+.booking-actions {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.small {
+  padding: 6px 14px !important;
+  font-size: 14px;
+}
+
+.booking-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.booking-card {
+  display: flex;
+  gap: 20px;
+  background: white;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.booking-card img {
+  width: 120px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.booking-info {
+  flex: 1;
+}
+
+.cancel-btn {
+  margin-top: 10px;
+  background: #ff4b4b;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.cancel-btn:hover {
+  background: #e03e3e;
+}
+
+.past {
+  opacity: 0.6;
+}
+
+.past-label {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 4px 10px;
+  background: #999;
+  color: white;
+  border-radius: 6px;
+}
+
+.booking-card {
+  display: flex;
+  gap: 16px;
+  background: #fff;
+  padding: 16px;
+  border-radius: 12px;
+  margin-bottom: 16px;
+  align-items: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.booking-img {
+  width: 120px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.booking-info {
+  flex: 1;
+}
+
+.seat-controller {
+  display: flex;
+  align-items: center;
+  margin-top: 8px;
+  gap: 10px;
+}
+
+.seat-btn {
+  background: #ddd;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+
+
+.faded {
+  opacity: 0.6;
+}
+
+
+/* ----------------------------------------------------------
+   RESPONSIVE
+----------------------------------------------------------- */
+
+@media (max-width: 900px) {
+  .navbar {
+    padding: 0.8rem 1.2rem;
+  }
+
+  .hero-slide {
+    height: 220px;
+    padding-left: 1.5rem;
+  }
+
+  .page-container {
+    margin-top: 1.2rem;
+  }
+
+  .event-detail {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.6rem;
+  }
+}
